@@ -1,0 +1,19 @@
+:root {
+  --ks-primary: #7C5CFF;
+  --ks-primary-dark: #6547E8;
+  --ks-secondary: #9B8AF8;
+  --ks-accent: #F4B860;
+  --ks-success: #4FD1A5;
+  --ks-attention: #E76F51;
+
+  --ks-bg: #F8F9FC;
+  --ks-surface: #FFFFFF;
+  --ks-soft: #EFEBFF;
+  --ks-text: #1F2937;
+  --ks-muted: #6B7280;
+  --ks-border: #E5E7EB;
+
+  --ks-radius: 16px;
+  --ks-radius-lg: 24px;
+  --ks-shadow: 0 8px 24px rgba(124, 92, 255, 0.10);
+}

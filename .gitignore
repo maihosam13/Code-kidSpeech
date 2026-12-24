@@ -1,0 +1,35 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Node (frontend + API)
+node_modules/
+dist/
+coverage/
+*.log
+
+# Python (AI service)
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Model cache
+.cache/
+models/
+
+# Database exports (may contain user data)
+dump/
+*.bson
+*.archive
+mongo-export/
+
+# Children's recordings (adjust to the real folder name)
+uploads/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

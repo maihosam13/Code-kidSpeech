@@ -1,0 +1,37 @@
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--ks-bg);
+  color: var(--ks-text);
+}
+
+.ks-card {
+  background: var(--ks-surface);
+  border-radius: var(--ks-radius);
+  box-shadow: var(--ks-shadow);
+  padding: 1.25rem;
+}
+
+.btn-ks {
+  background: var(--ks-primary);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+.btn-ks:hover { background: var(--ks-primary-dark); color: #fff; }
+.btn-ks:disabled { opacity: 0.5; }
+
+.btn-ks-outline {
+  background: transparent;
+  color: var(--ks-primary);
+  border: 1.5px solid var(--ks-primary);
+  border-radius: 999px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 700;
+}
+.btn-ks-outline:hover { background: var(--ks-soft); color: var(--ks-primary); }
+
+.text-ks { color: var(--ks-primary); }
+.bg-ks-soft { background: var(--ks-soft); }
